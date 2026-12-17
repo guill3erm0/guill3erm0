@@ -1,26 +1,10 @@
-<div align="center">
-  
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=000000&height=220&section=header&text=GUILLERMO%20CHARRO&fontSize=40&fontAlignY=38&animation=twinkling&fontColor=ffffff&desc=Frontend%20Developer%20%7C%20React%20%7C%20E-commerce%20UI&descAlignY=58&descSize=18" alt="Header Guillermo" width="100%"/>
-  
-  <br>
+# Guillermo Charro
+Desarrollador full stack freelance — webs, apps y software a medida.
+Trabajo con un flujo asistido por IA (Claude Code, Codex): defino producto y arquitectura, dirijo la generación de código, lo reviso y depuro, y me encargo de integraciones, puesta en producción y soporte.
 
-  <a href="https://www.linkedin.com/in/guillermo-charro-web" target="_blank">
-    <img src="https://img.shields.io/badge/LINKEDIN-Connect-000000?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn Guillermo"/>
-  </a>
+Stack habitual: React · TypeScript · React Native (Expo) · Node.js/NestJS · PostgreSQL · Firebase · Stripe · APIs REST y webhooks · WordPress/Elementor · SEO técnico
 
-  <br><br>
-
-  <p style="font-size: 16px; width: 60%;">
-    Desarrollador Frontend enfocado en crear experiencias fluidas con <strong>React</strong> y <strong>Tailwind</strong>.<br>
-    Transformando diseños en código limpio, escalable y pixel-perfect.
-  </p>
-
-  <br>
-
-  <img src="https://skillicons.dev/icons?i=react,js,html,css,tailwind,nodejs,git,vscode&theme=light" />
-
-  <br><br>
-
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=000000&height=80&section=footer" width="100%"/>
-
-</div>
+Proyectos: SAILOS Facturación (SaaS con integración VeriFactu/AEAT), Finding (subastas en tiempo real con Stripe), tarjeta de fidelización digital para negocios locales (en validación).
+Clientes: Llobregat Dental, sailos.es.
+Portfolio: https://guillermo-charro.netlify.app/ · Contacto: g.charro@guillermocharro.com · LinkedIn: linkedin.com/in/guillermo-charro-web
+Estudio Negocios y Marketing Internacional en ESCI-UPF. Inglés B2 (IELTS 6.5).
